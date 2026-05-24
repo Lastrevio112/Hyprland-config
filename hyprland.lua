@@ -20,10 +20,6 @@ local menu        = "hyprlauncher"
 
 -- See https://wiki.hypr.land/Configuring/Basics/Autostart/
 
--- Autostart necessary processes (like notifications daemons, status bars, etc.)
--- Or execute your favorite apps at launch like this:
---
-
 --Setting up startup rules:
 hl.window_rule({
     name  = "startup-workspace-chromium",
@@ -279,11 +275,12 @@ hl.gesture({
     action = "workspace"
 })
 
--- Example per-device config
--- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
+-- setting middle mouse press for scrolling:
 hl.device({
-    name        = "GXTP5100:00 27C6:01E0 Mouse",
+    name        = "sinowealth-game-mouse",
     sensitivity = 0,
+    scroll_method = "on_button_down",
+    scroll_button = 274
 })
 
 
